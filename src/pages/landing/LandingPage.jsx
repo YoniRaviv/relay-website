@@ -5,6 +5,7 @@ import {
   featureCards,
   governanceContent,
   heroContent,
+  installContent,
   platformIntro,
   showcaseContent,
   summaryContent,
@@ -13,6 +14,7 @@ import {
 import { CtaSection } from "./sections/CtaSection";
 import { GovernanceSection } from "./sections/GovernanceSection";
 import { HeroSection } from "./sections/HeroSection";
+import { InstallSection } from "./sections/InstallSection";
 import { PlatformSection } from "./sections/PlatformSection";
 import { ShowcaseSection } from "./sections/ShowcaseSection";
 import { SummarySection } from "./sections/SummarySection";
@@ -23,6 +25,7 @@ export function LandingPage() {
     <Shell currentPath="/">
       <main>
         <HeroSection content={heroContent} />
+        <InstallSection content={installContent} />
         <PlatformSection intro={platformIntro} cards={featureCards} />
         <WorkflowSection content={workflowContent} />
         <ShowcaseSection content={showcaseContent} />

@@ -106,7 +106,7 @@ export const structuredData = {
     "@type": "SoftwareApplication",
     name: "Relay",
     applicationCategory: "DeveloperApplication",
-    operatingSystem: "macOS",
+    operatingSystem: "macOS, Windows, Linux",
     offers: {
       "@type": "Offer",
       price: "0",
@@ -115,8 +115,8 @@ export const structuredData = {
     description:
       "Desktop app that turns AI coding agents into a visual Kanban build loop with PRD generation, task decomposition, and human review gates.",
     url: DOMAIN,
-    downloadUrl:
-      "https://github.com/YoniRaviv/Relay/releases/latest/download/Relay-Mac-Installer.dmg",
+    downloadUrl: "https://www.npmjs.com/package/relay-studio",
+    softwareHelp: `${DOMAIN}/docs/`,
     license: "https://www.gnu.org/licenses/gpl-3.0.html",
     author: {
       "@type": "Person",
