@@ -18,7 +18,7 @@ export const docsPageContent = {
       id: "getting-started",
       title: "Getting Started",
       body:
-        "Download Relay, choose your engine, and open a project folder. Relay creates a local .relay/relay.db SQLite database in your project to persist all state — specs, tasks, metrics, and agent logs. No cloud, no account required.",
+        "Run `npx relay-studio` to launch Relay instantly — no signed installer required — or install it globally with `npm install -g relay-studio`. Relay runs on macOS, Windows, and Linux. Choose your engine, open a project folder, and Relay creates a local .relay/relay.db SQLite database in your project to persist all state — specs, tasks, metrics, and agent logs. No cloud, no account required.",
       cards: [
         {
           title: "1. Choose an engine",
@@ -252,11 +252,10 @@ export const docsPageContent = {
   cta: {
     title: "Ready to try it?",
     description:
-      "Download Relay, open a project, and describe your first feature. The agent handles the rest.",
+      "Run npx relay-studio, open a project, and describe your first feature. The agent handles the rest.",
     button: {
-      label: "Download for Mac",
-      href: "https://github.com/YoniRaviv/Relay/releases/latest/download/Relay-Mac-Installer.dmg",
-      external: true,
+      label: "Install with npx",
+      href: "/#install",
     },
   },
 };

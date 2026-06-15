@@ -3,9 +3,32 @@ export const heroContent = {
   title: ["Ship features with", "structured autonomy."],
   description:
     "Relay Studio turns a plain-language feature request into a PRD, decomposes it into scoped tasks, and runs an autonomous build loop — with isolated commits, task-level diffs, and human review gates at every step.",
-  primaryCta: { label: "Download for macOS", href: "https://github.com/YoniRaviv/Relay/releases/latest/download/Relay-Mac-Installer.dmg", external: true },
+  primaryCta: { label: "Install with npx", href: "#install" },
   secondaryCta: { label: "Open Docs", href: "/docs/" },
-  meta: ["macOS only", "Open source", "Claude Code + Codex"],
+  meta: ["macOS · Windows · Linux", "Open source", "Claude Code + Codex"],
+};
+
+export const installContent = {
+  eyebrow: "Install",
+  title: "Run Relay Studio in one command.",
+  description:
+    "No signed installer, no Gatekeeper warnings — Relay ships on npm. Run it instantly with npx, or install it globally. Works on macOS, Windows, and Linux.",
+  command: "npx relay-studio",
+  alt: {
+    label: "Or install globally:",
+    command: "npm install -g relay-studio",
+  },
+  note: "First run caches the app to ~/.relay-studio/ — every launch after that is instant.",
+  platforms: [
+    { name: "macOS", note: "Apple Silicon via npm · Intel via .dmg" },
+    { name: "Windows", note: "x64" },
+    { name: "Linux", note: "x64 · AppImage" },
+  ],
+  downloadCta: {
+    label: "Prefer a packaged build? Browse the releases",
+    href: "https://github.com/YoniRaviv/Relay/releases/latest",
+    external: true,
+  },
 };
 
 export const platformIntro = {
@@ -181,9 +204,8 @@ export const ctaContent = {
   description:
     "Relay Studio is free, open source, and runs locally. No API keys needed — it uses your existing Claude Code authentication. Bring your own keys if you want SDK or Codex engines.",
   primaryCta: {
-    label: "Download for macOS",
-    href: "https://github.com/YoniRaviv/Relay/releases/latest/download/Relay-Mac-Installer.dmg",
-    external: true,
+    label: "Install with npx",
+    href: "#install",
   },
   secondaryCta: {
     label: "View Repository",
